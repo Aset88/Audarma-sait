@@ -250,6 +250,46 @@
     font-size:1rem;
   }
 
+  section.location{
+    position:relative; z-index:2;
+    padding: 6vh 6vw 10vh;
+    text-align:center;
+  }
+  section.location .addr{
+    font-family:'Fraunces', serif;
+    font-size:1.15rem;
+    color:var(--cream);
+    margin-bottom:6px;
+  }
+  section.location .addr-label{
+    font-size:0.75rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:rgba(242,237,226,0.55);
+    margin-bottom:14px;
+  }
+  .map-row{
+    display:flex; justify-content:center; gap:14px; flex-wrap:wrap;
+    margin-top:24px;
+  }
+  .map-btn{
+    display:inline-flex; align-items:center; gap:10px;
+    padding:14px 26px;
+    border-radius:100px;
+    border:1px solid var(--line);
+    color:var(--cream);
+    text-decoration:none;
+    font-weight:700;
+    font-size:0.9rem;
+    transition:all .25s ease;
+  }
+  .map-btn:hover{ border-color:var(--gold-soft); color:var(--gold-soft); }
+  .map-btn .dot{
+    width:8px; height:8px; border-radius:50%;
+    background:var(--teal);
+    flex-shrink:0;
+  }
+
   footer{
     position:relative; z-index:2;
     padding:30px 6vw 40px;
@@ -336,6 +376,19 @@
         <span class="label">Instagram</span>
         <span class="value">__mak9__</span>
       </div>
+    </a>
+  </div>
+</section>
+
+<section class="location">
+  <div class="addr-label">Мекенжай</div>
+  <div class="addr">Алтын Орда, дом 11Д</div>
+  <div class="map-row">
+    <a class="map-btn" href="https://2gis.kz/search/Алтын%20Орда%20дом%2011Д" target="_blank" rel="noopener">
+      <span class="dot"></span> 2ГИС арқылы ашу
+    </a>
+    <a class="map-btn" href="https://yandex.kz/maps/?text=Алтын%20Орда%20дом%2011Д" target="_blank" rel="noopener">
+      <span class="dot"></span> Яндекс Картамен ашу
     </a>
   </div>
 </section>
